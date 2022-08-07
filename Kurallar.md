@@ -29,6 +29,7 @@ Ayrıca "Sevgili arayan DM." gibi ifadeler asla kullanamazsınız.
 * Pornografik videolar
 * Kan içeren resimler
 * Şiddet içeren GIF'ler
+
 ...
 
 # Kural 5
