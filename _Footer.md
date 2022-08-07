@@ -1,6 +1,3 @@
-
-***
-
 * [Sunucumuz](https://discord.gg/xGTNE42c7K)
 
 | Sayfalar | Sunucu Sahipleri |
