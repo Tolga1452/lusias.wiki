@@ -64,7 +64,7 @@ Bu kural sunucudaki sohbeti olabildiğince temiz tutmak için gereklidir. Ayrıc
 # Kural 12
 > Yetkilileri gereksiz sebeplerden dolayı rahatsız edemezsiniz.
 
-## Örnekler
+## Bunlara örnekler
 * Durup dururken veya fazladan etiketlemek
 * Zaten bilgilendirme sayfalarında verdiğimiz bilgileri sormak
 * Uyarı alındığında sebebini sormak (zaten bilgilendiriyoruz)
