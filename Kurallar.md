@@ -54,7 +54,7 @@ Sunucumuzda genel kitleyi olabildiğince serbest tutmaya çalışıyoruz ama iş
 > Sunucu veya sistemlerimizdeki açıklardan yararlanmak veya kasten bozmak/bozmaya çalışmak kesinlikle yasaktır.
 
 # Kural 10
-> Yetkililerden rol, yetki, Lusia Coin vb. şeyler istemek yasaktır.
+> Yetkililerden rol, yetki, [Lusia Coin](https://tolgchu.notion.site/Lusia-Coin-4580030024344a6983e5acdc75a97171) vb. şeyler istemek yasaktır.
 
 # Kural 11
 > Spam, flood, fazla emoji vb. şeyler yasaktır.
