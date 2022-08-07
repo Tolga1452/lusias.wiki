@@ -1,1 +1,1 @@
-test
+[Sunucumuza katıl!](https://discord.gg/xGTNE42c7K)
