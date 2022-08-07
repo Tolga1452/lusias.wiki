@@ -48,7 +48,7 @@ Sunucumuzda genel kitleyi olabildiğince serbest tutmaya çalışıyoruz ama iş
 > Sunucumuzda ağır veya herhangi bir kişiyi rahatsız edebilecek şaka, troll, kışkırtma vb. şeylere izin verilmez.
 
 ## Daha fazla bilgi
-[Kural 6]() ile benzer fakat bu kural davranış değil şakalaşma ağırlıklı.
+[Kural 6](https://github.com/Tolga1452/lusias/wiki/Kurallar#kural-6) ile benzer fakat bu kural davranış değil şakalaşma ağırlıklı.
 
 # Kural 9
 > Sunucu veya sistemlerimizdeki açıklardan yararlanmak veya kasten bozmak/bozmaya çalışmak kesinlikle yasaktır.
